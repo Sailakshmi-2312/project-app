@@ -1,0 +1,5 @@
+# App team owns services
+services/ sailakshmi-2312/app-team
+
+# Platform team owns Helm charts
+charts/ sailakshmi-2312/platform-team
